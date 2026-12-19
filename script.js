@@ -4,7 +4,7 @@
    ===================================================================== */
 const INVITACION = {
   nombre: ["Mayeli"],            // un renglón por elemento; puede ser solo uno
-  frase: "Con la bendición de Dios y de mis padres",
+  frase: "Con la bendición de Dios y de mis padres\nManuel y Eli",
   fecha: "2027-01-16",                       // año-mes-día; el día de la semana se calcula solo
   hora: "9:00 pm",
 
