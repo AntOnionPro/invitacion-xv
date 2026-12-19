@@ -20,9 +20,9 @@ const INVITACION = {
     {
       titulo: "Recepción",
       hora: "9:00 pm",
-      lugar: "Campestres Nueva Ilusión",
-      direccion: "Calle Juan Romero sn entre calle R y calle Q, col. Campestre nueva Ilusión.",
-      mapa: "https://maps.app.goo.gl/Ha9Ykr1bDnNu5t7a6",
+      lugar: "Eventos la Palapa",
+      direccion: "Av. Juan Romero Seccion 562, 83285",
+      mapa: "https://maps.app.goo.gl/5nJ1simFf7djYtwQ7?g_st=aw",
     },
   ],
 
