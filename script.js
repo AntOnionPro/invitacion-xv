@@ -36,7 +36,7 @@ const INVITACION = {
   asistencia: {
     fechaLimite: "2027-01-16",
     maxPersonas: 10,                         // máximo por registro
-    urlHoja: "https://script.google.com/macros/s/TU-CODIGO/exec",                             // URL de Apps Script que termina en /exec (ver LEEME.md)
+    urlHoja: "https://script.google.com/macros/s/AKfycbyud93G-mOi9zu8rz8KS_eESLBSJLTqiwJtxKkRnVyaI5dwI855Y0E3rA1Bv_EAXlX37w/exec",  // URL de Apps Script que termina en /exec (ver LEEME.md)
   },
 
   musica: "assets/cancion.mp3",              // reemplaza el archivo conservando el nombre
