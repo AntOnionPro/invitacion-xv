@@ -3,7 +3,7 @@
    (El título y la imagen que muestra WhatsApp se cambian en index.html)
    ===================================================================== */
 const INVITACION = {
-  nombre: ["Mayeli", "Maite"],            // un renglón por elemento; puede ser solo uno
+  nombre: ["Mayeli"],            // un renglón por elemento; puede ser solo uno
   frase: "Con la bendición de Dios y de mis padres",
   fecha: "2027-01-16",                       // año-mes-día; el día de la semana se calcula solo
   hora: "9:00 pm",
@@ -36,7 +36,7 @@ const INVITACION = {
   asistencia: {
     fechaLimite: "2027-01-16",
     maxPersonas: 10,                         // máximo por registro
-    urlHoja: "",                             // URL de Apps Script que termina en /exec (ver LEEME.md)
+    urlHoja: "https://script.google.com/macros/s/TU-CODIGO/exec",                             // URL de Apps Script que termina en /exec (ver LEEME.md)
   },
 
   musica: "assets/cancion.mp3",              // reemplaza el archivo conservando el nombre
