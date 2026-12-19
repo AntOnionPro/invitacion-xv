@@ -175,7 +175,7 @@ a { color: inherit; -webkit-tap-highlight-color: transparent; }
   padding: 2.25rem var(--margen);
 }
 .corona { width: 66px; height: 56px; margin-inline: auto; color: var(--rosa-oro); }
-.frase { font: 400 1.125rem/1.35 var(--versalitas); text-align: center; text-wrap: balance; }
+.frase { font: 400 1.125rem/1.35 var(--versalitas); text-align: center; text-wrap: balance; white-space: pre-line; }
 .mis-xv { display: block; font: 400 clamp(1.6rem, 7.4vw, 2.3rem)/1 var(--versalitas); }
 .mis-xv b {
   display: block;
