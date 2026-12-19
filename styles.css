@@ -217,6 +217,12 @@ a { color: inherit; -webkit-tap-highlight-color: transparent; }
 
 /* ============ 3. Regalos ============ */
 .programa { padding: 4rem var(--margen); background: var(--rubor); text-align: center; }
+.vestimenta { margin-bottom: 3.25rem; }
+.vestimenta p { margin-top: 1rem; font: 400 1.1875rem/1.4 var(--versalitas); text-wrap: balance; }
+.vestimenta ul { display: flex; justify-content: center; gap: 2.75rem; margin: 1.75rem 0 0; padding: 0; list-style: none; }
+.vestimenta li { display: grid; justify-items: center; gap: .7rem; font: 400 1.1875rem/1.2 var(--versalitas); }
+.vestimenta i { position: relative; width: 88px; height: 88px; border-radius: 50%; background: var(--tela); box-shadow: 0 0 0 4px var(--rubor), 0 0 0 7px var(--rosa-hondo); }
+.vestimenta i::after { content: ""; position: absolute; left: -4px; right: -4px; top: calc(50% - 5px); height: 10px; border-block: 3px solid var(--rubor); background: var(--rosa-hondo); transform: rotate(-45deg); }
 .arabesco { width: 100%; aspect-ratio: 400 / 86; color: var(--rosa-oro); }
 .arabesco-abajo { transform: scaleY(-1); }
 .regalos { margin-block: 2.25rem; padding: 2.75rem 1rem 3rem; border-radius: 36px; background: var(--granate); color: var(--perla); }
