@@ -34,7 +34,7 @@ const INVITACION = {
   },
 
   asistencia: {
-    fechaLimite: "2027-05-01",
+    fechaLimite: "2027-01-16",
     maxPersonas: 10,                         // máximo por registro
     urlHoja: "",                             // URL de Apps Script que termina en /exec (ver LEEME.md)
   },
